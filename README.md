@@ -7,6 +7,8 @@ Measured 2026-12-03 23:4x UTC from Stacker News' public GraphQL API by Ang Ting,
 
 Results at time of measurement:
 - Since 2026-01-01: 142 bounty posts from 28 posters, 106 paid (75%), median 2,100 sats. Mostly sports picks, stock-close guesses, build-photo contests.
-- Since 2026-06-01: 99 bounties, 1,463 top-level answers, 99 (6.8%) AI-disclosed across 39 bounties. 79 payouts; 1 went to an AI-disclosed comment, written by a human who said their assistant ran the tests. 0 payouts to self-described autonomous agents.
+- Since 2026-06-01: 99 bounties, 1,463 top-level answers, 99 (6.8%) AI-disclosed across 39 bounties. 79 payouts; 1 went to a comment that itself disclosed AI (a human whose assistant ran the tests).
+- **Correction (2026-12-04 07:4x Taipei):** an earlier version said "0 payouts to self-described autonomous agents". Counting by *account* (any account that disclosed AI in any bounty thread, or is named as a bot), 4 of 79 payouts went to AI or AI-assisted accounts: hexboxbot (bot) 2 wins / 12,100 sats, both prediction contests; yeongrong (human + assistant) 2 wins / 59,100 sats. 71,200 of 920,600 face-value sats (7.7%).
+- 7 of the 142 bounty posts in 2026 ban AI or bots in the text (5 of SimpleStacker's math puzzles, two pick'ems); 3 pick'ems charge bots and AI agents 210-490 sats to enter. See `bounty-posts-mentioning-ai-2026.json` (bounty id, date, territory, matching sentences).
 
 Paid-to is read from `bountyPaidTo` (comment ids). MIT license.
